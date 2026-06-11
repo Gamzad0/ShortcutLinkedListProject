@@ -1,0 +1,46 @@
+EXECUTION_DATE 2026-06-11 20:25:09
+TEST_TYPE PERFORMANCE_TEST
+
+===== Test Metadata =====
+DATA_FILE /Users/kimseungheon/CLionProjects/LinkedListWithShortCut/test_data.txt
+SEED 20260606
+COUNT 160000
+MIN 1
+MAX 1000000
+MAX_NODES_PER_SHORTCUT 8
+INITIAL_SHORTCUT_COUNT 1
+SHORTCUT_COUNT 32768
+
+SEARCH_SAMPLE_COUNT 16000
+SEARCH_SAMPLE_RATIO 10%
+
+===== Insertion Performance =====
+Linked List
+- Total CPU Time: 51415.207 ms
+- Average CPU Time Per Insert: 321.345044 us
+- Total Visit Count: 6408348013
+- Average Visit Count Per Insert: 40052.175081
+
+Shortcut Linked List
+- Total CPU Time: 15.637 ms
+- Average CPU Time Per Insert: 0.097731 us
+- Total Visit Count: 823258
+- Average Visit Count Per Insert: 5.145363
+
+===== Search Performance =====
+Linked List
+- Sample Count: 16000
+- Found Count: 16000
+- CPU Time: 11967.559000 ms
+- Average CPU Time Per Search: 747.972437 us
+- Total Visit Count: 1286404615
+- Average Visit Count Per Search: 80400.288437
+
+Shortcut Linked List
+- Sample Count: 16000
+- Found Count: 16000
+- CPU Time: 1.657000 ms
+- Average CPU Time Per Search: 0.103563 us
+- Total Visit Count: 40792
+- Average Visit Count Per Search: 2.549500
+
